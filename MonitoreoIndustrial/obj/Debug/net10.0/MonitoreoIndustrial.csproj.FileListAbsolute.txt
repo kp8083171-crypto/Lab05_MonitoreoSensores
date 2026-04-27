@@ -12,3 +12,4 @@ C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\
 C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.pdb
 C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.genruntimeconfig.cache
 C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\ref\MonitoreoIndustrial.dll
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.sourcelink.json
