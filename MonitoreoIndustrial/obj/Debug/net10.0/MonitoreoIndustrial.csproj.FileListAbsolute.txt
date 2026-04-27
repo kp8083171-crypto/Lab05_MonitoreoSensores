@@ -1,0 +1,14 @@
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\bin\Debug\net10.0\MonitoreoIndustrial.exe
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\bin\Debug\net10.0\MonitoreoIndustrial.deps.json
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\bin\Debug\net10.0\MonitoreoIndustrial.runtimeconfig.json
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\bin\Debug\net10.0\MonitoreoIndustrial.dll
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\bin\Debug\net10.0\MonitoreoIndustrial.pdb
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.AssemblyInfoInputs.cache
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.AssemblyInfo.cs
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.csproj.CoreCompileInputs.cache
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.dll
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\refint\MonitoreoIndustrial.dll
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.pdb
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.genruntimeconfig.cache
+C:\Users\KEVIN\OneDrive\Desktop\Lab05_MonitoreoSensores\MonitoreoIndustrial\obj\Debug\net10.0\ref\MonitoreoIndustrial.dll
